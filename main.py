@@ -21,7 +21,7 @@ def main():
     tratadores = []
     recintos = []
 
-    # Carregar ou inicializar dados
+    # Carregar ou inicializar dados -
     try:
         animais_data = carregar_dados("animais.json") or inicializar_dados_iniciais()[0]
         tratadores_data = carregar_dados("tratadores.json") or inicializar_dados_iniciais()[1]
